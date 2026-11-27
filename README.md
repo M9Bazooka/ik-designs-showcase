@@ -268,4 +268,4 @@ Rather than treating consultations and orders as the same entity in different st
 
 ---
 
-Built solo by **Mohammed Waliuddin**, as part of **Aether AI** agency work.
+Built by **Mohammed Waliuddin** as client work through **Verris Technologies**.
